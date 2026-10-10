@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Lesang Travel and Tours</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Lesang Travel and Tours logo">
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h1>Request a Quote</h1>
+        <p>Tell us about your trip and we'll send you a clear, written quote.</p>
+    </section>
+
+    <section class="contact-page">
+
+        <div class="contact-details">
+            <h2>Get in Touch</h2>
+            <p><strong>Phone:</strong><br><a href="tel:+27659666043">065 966 6043</a></p>
+            <p><strong>WhatsApp:</strong><br><a href="https://wa.me/27659666043">Chat with us on WhatsApp</a></p>
+            <p><strong>Email:</strong><br><a href="mailto:lesangtravelandtours@gmail.com">lesangtravelandtours@gmail.com</a></p>
+            <p><strong>Address:</strong><br>916 Mentz Malesa, Mankweng,<br>Capricorn Region, Limpopo, 0727</p>
+            <p><strong>Contact person:</strong><br>Mologadi Letsilane, Director</p>
+        </div>
+
+        <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+            <input type="hidden" name="_subject" value="New quote request from the Lesang website">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="phone">Phone / WhatsApp Number</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email">
+
+            <label for="type">I'm travelling as</label>
+            <select id="type" name="traveller_type" required>
+                <option value="">Please choose...</option>
+                <option>Individual or family</option>
+                <option>Group or organisation</option>
+                <option>School</option>
+                <option>Company (corporate travel)</option>
+            </select>
+
+            <label for="destination">Where would you like to go?</label>
+            <input type="text" id="destination" name="destination" placeholder="e.g. Durban, Cape Town, not sure yet">
+
+            <div class="form-row">
+                <div>
+                    <label for="date">Preferred travel date</label>
+                    <input type="date" id="date" name="travel_date">
+                </div>
+                <div>
+                    <label for="people">Number of travellers</label>
+                    <input type="number" id="people" name="travellers" min="1" placeholder="e.g. 4">
+                </div>
+            </div>
+
+            <label for="message">Anything else we should know?</label>
+            <textarea id="message" name="message" rows="4" placeholder="Budget, activities, special requests..."></textarea>
+
+            <button type="submit" class="btn btn-solid">Send Quote Request</button>
+
+        </form>
+
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h3>Lesang Travel and Tours</h3>
+                <p>Quality Travel For Less.</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>065 966 6043</p>
+                <p>lesangtravelandtours@gmail.com</p>
+                <p>916 Mentz Malesa, Mankweng,<br>Limpopo, 0727</p>
+            </div>
+            <div>
+                <h4>Follow</h4>
+                <p><a href="#">Facebook</a></p>
+                <p><a href="#">Instagram</a></p>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2026 Lesang Travel and Tours. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
