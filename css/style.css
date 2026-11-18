@@ -53,7 +53,9 @@ h1, h2, h3 {
 .hero {
     text-align: center;
     padding: 7rem 2rem;
-    background: linear-gradient(135deg, var(--blue), var(--purple));
+    background-image: linear-gradient(rgba(43, 79, 196, 0.75), rgba(122, 43, 181, 0.75)), url('../images/hero.jpg');
+    background-size: cover;
+    background-position: center;
     color: var(--white);
 }
 
